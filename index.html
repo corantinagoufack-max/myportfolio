@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PromptForge | AI-Full Stack Developer</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="#home" class="logo">
+                    <i class="fas fa-code"></i>
+                    <span>Prompt<span class="logo-highlight">Forge</span></span>
+                </a>
+                
+                <div class="nav-menu">
+                    <ul class="nav-links">
+                        <li><a href="#home" class="nav-link active">Home</a></li>
+                        <li><a href="#about" class="nav-link">About</a></li>
+                        <li><a href="#skills" class="nav-link">Skills</a></li>
+                        <li><a href="#projects" class="nav-link">Projects</a></li>
+                        <li><a href="#experience" class="nav-link">Experience</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                        <li><a href="#" id="nav-cv-download" class="nav-link cv-download-link">
+                            <i class="fas fa-download"></i> CV
+                        </a></li>
+                    </ul>
+                    
+                    <div class="theme-toggle">
+                        <i class="fas fa-moon"></i>
+                    </div>
+                    
+                    <button class="mobile-toggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h6 class="hero-subtitle">AI-INTEGRATED Full Stack Developer</h6>
+                    <h1 class="hero-title">Forging Code with <span class="highlight">Intelligence</span></h1>
+                    <p class="hero-description">
+                        Transforming complex prompts into production-ready applications. 
+                        Specializing in AI-integrated development with clean architecture.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">
+                            <i class="fas fa-rocket"></i> View Projects
+                        </a>
+                        <a href="#contact" class="btn btn-outline">
+                            <i class="fas fa-paper-plane"></i> Contact Me
+                        </a>
+                        <!-- CV Download Button -->
+                        <a href="#" id="cv-download-btn" class="btn btn-primary">
+                            <i class="fas fa-download"></i> Download CV
+                        </a>
+                    </div>
+                    
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <h3 class="stat-number">10+</h3>
+                            <p class="stat-label">Projects</p>
+                        </div>
+                        <div class="stat">
+                            <h3 class="stat-number">100%</h3>
+                            <p class="stat-label">Satisfaction</p>
+                        </div>
+                        <div class="stat">
+                            <h3 class="stat-number">3+</h3>
+                            <p class="stat-label">Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-image">
+                    <div class="image-container">
+                        <img id="profile-picture" src="assets\images\WhatsApp Image 2025-12-07 at 05.22.22_d3b58a89.jpg" alt="PromptForge">
+                        <div class="image-frame"></div>
+                        <div class="floating-badge">
+                            <i class="fas fa-robot"></i>
+                            <span>AI Specialist</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About <span class="highlight">Me</span></h2>
+                <p class="section-subtitle">Crafting intelligent solutions since 2022</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="assets/images/profile-about.jpg" alt="About PromptForge">
+                </div>
+                
+                <div class="about-text">
+                    <h3>PromptForge <span class="subtitle">Founded by Alapani Corantin from IUSJC</span></h3>
+                    <p>
+                        I'm a passionate full-stack developer specializing in AI-integrated applications. 
+                        My journey began at Institut Universitaire Saint Jean Du Cameroun more precisely from the etokkoss campus, 
+                        where I discovered the power of combining technology with creative problem-solving.
+                    </p>
+                    
+                    <div class="about-info">
+                        <div class="info-item">
+                            <span class="info-label"><i class="fas fa-user"></i> Name:</span>
+                            <span id="info-name" class="info-value">Alapani Corantin</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label"><i class="fas fa-envelope"></i> Email:</span>
+                            <span id="info-email" class="info-value">promptforge237@gmail.com</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label"><i class="fas fa-graduation-cap"></i> Education:</span>
+                            <span id="info-education" class="info-value">IUSJC</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label"><i class="fab fa-whatsapp"></i> WhatsApp:</span>
+                            <span id="info-whatsapp" class="info-value" style="cursor: pointer;" title="Click to chat">+237 657 66 61 04</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label"><i class="fas fa-download"></i> Resume:</span>
+                            <span class="info-value">
+                                <a href="#" id="about-cv-download" style="color: var(--accent-blue); text-decoration: none;">
+                                    Download CV <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </span>
+                        </div>
+                    </div>
+                    
+                    <p class="about-quote">
+                        "I believe in creating software that not only functions flawlessly but also 
+                        understands and adapts to user needs through intelligent design."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Technical <span class="highlight">Expertise</span></h2>
+                <p class="section-subtitle">Technologies I work with</p>
+            </div>
+            
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <i class="fas fa-code skill-icon"></i>
+                        <h3>Frontend</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span>React</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" data-level="95"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Angular</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" data-level="95"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Next.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" data-level="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>TypeScript</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" data-level="85"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <i class="fas fa-server skill-icon"></i>
+                        <h3>Backend</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span>Node.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" data-level="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Python</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" data-level="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>PostgreSQL</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" data-level="88"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <i class="fas fa-brain skill-icon"></i>
+                        <h3>AI/ML</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span>OpenAI API</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" data-level="92"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>TensorFlow</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" data-level="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>LangChain</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" data-level="85"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured <span class="highlight">Projects</span></h2>
+                <p class="section-subtitle">AI-powered solutions I've built</p>
+            </div>
+            
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="ai">AI/ML</button>
+                <button class="filter-btn" data-filter="web">Web Apps</button>
+                <button class="filter-btn" data-filter="mobile">Mobile</button>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- Projects will be dynamically loaded -->
+            </div>
+            
+            <!-- Additional CV Download Button in Projects Section -->
+            <div class="section-cta" style="text-align: center; margin-top: 3rem;">
+                <p style="margin-bottom: 1.5rem; color: var(--text-muted);">
+                    Interested in my work? Download my complete portfolio and CV
+                </p>
+                <a href="#" id="projects-cv-download" class="btn btn-primary">
+                    <i class="fas fa-download"></i> Download Full Portfolio & CV
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Experience & <span class="highlight">Education</span></h2>
+                <p class="section-subtitle">My professional journey</p>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">2022 - Present</div>
+                    <div class="timeline-content">
+                        <h3>AI-Full Stack Developer</h3>
+                        <h4>PromptForge</h4>
+                        <p>Founded and developed AI-powered applications for various clients worldwide.</p>
+                        <a href="#" class="timeline-cv-link" style="color: var(--accent-blue); text-decoration: none; font-size: 0.9rem;">
+                            <i class="fas fa-download"></i> Download detailed experience
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-date">2024 - 2027</div>
+                    <div class="timeline-content">
+                        <h3>Institut Universitaire Saint Jean Du Cameroun</h3>
+                        <h4>Bachelor's Degree</h4>
+                        <p>Studied the conception and development of mobile and web applications for the digital economy.</p>
+                        <a href="#" class="timeline-cv-link" style="color: var(--accent-blue); text-decoration: none; font-size: 0.9rem;">
+                            <i class="fas fa-download"></i> Download academic details
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Let's <span class="highlight">Connect</span></h2>
+                <p class="section-subtitle">Get in touch for collaborations</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p id="contact-email">promptforge237@gmail.com</p>
+                            <a href="mailto:promptforge237@gmail.com" class="contact-link">
+                                <i class="fas fa-paper-plane"></i> Send Email
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <p id="contact-whatsapp">+237 657 66 61 04</p>
+                            <a href="#" class="whatsapp-link" id="whatsapp-chat">
+                                <i class="fab fa-whatsapp"></i> Chat Now
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Remote - Available Worldwide</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-download"></i>
+                        <div>
+                            <h4>Resume</h4>
+                            <p>Download my CV for detailed information</p>
+                            <a href="#" id="contact-cv-download" class="contact-link">
+                                <i class="fas fa-download"></i> Download CV
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-code"></i>
+                    <span>Prompt<span>Forge</span></span>
+                </div>
+                <p class="footer-tagline">Forging intelligent solutions since 2022</p>
+                
+                <div class="social-links">
+                    <a href="https://github.com/PromptForge237" class="social-link" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/alapani-corantin" class="social-link" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://twitter.com/promptforge" class="social-link" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://discord.gg/promptforge237" class="social-link" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-discord"></i>
+                    </a>
+                </div>
+                
+                <div class="footer-cta" style="margin: 1.5rem 0;">
+                    <a href="#" id="footer-cv-download" class="btn btn-outline" style="padding: 0.75rem 1.5rem;">
+                        <i class="fas fa-download"></i> Download CV
+                    </a>
+                </div>
+                
+                <p class="copyright">
+                    © 2024 PromptForge. Founded by Alapani Corantin from IUSJC. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="scripts/main.js"></script>
+    <script src="config/personal-info.js"></script>
+</body>
+</html>
